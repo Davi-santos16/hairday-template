@@ -1,0 +1,16 @@
+{
+  "name": "haiday",
+  "description": "Aplicação Web para agendamento de corte decabelo",
+  "author": "Davi",
+  "scripts": {
+    "server": "json-server --watch server.json",
+    "build": "webpack"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "devDependencies": {
+    "webpack": "^5.106.2",
+    "webpack-cli": "^7.0.2"
+  }
+}

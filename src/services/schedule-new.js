@@ -1,0 +1,21 @@
+import { apiConfig } from "./api-config";
+
+export async function scheduleNew({ id, name, when }) {
+  try {
+    await fetch(`${apiConfig.baseURL}/schedules`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        id,
+        name,
+        when,
+      }),
+    });
+    alert("agendamento realizado com sucesso!")
+  } catch (error) {
+    console.log(error);
+    alert("nao foi possivel agendar");
+  }
+}

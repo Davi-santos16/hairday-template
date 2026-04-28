@@ -3,7 +3,7 @@
   "description": "Aplicação Web para agendamento de corte decabelo",
   "author": "Davi",
   "scripts": {
-    "server": "json-server  server.json",
+    "server": "json-server  server.json --port=3333",
     "build": "webpack",
     "dev": "webpack server"
   },

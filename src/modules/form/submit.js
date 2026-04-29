@@ -1,5 +1,6 @@
 import dayjs from "dayjs";
 import { scheduleNew } from "../../services/schedule-new.js";
+import {schedulesDay} from "../schedules/load.js"
 const form = document.querySelector("form");
 const clientName = document.getElementById("client");
 const selectedDate = document.querySelector("#date");
@@ -37,6 +38,9 @@ form.onsubmit = async (e) => {
       name,
       when,
     });
+    await schedulesDay()
+
+    clientName.value = ""
   } catch (error) {
     alert("Não foi possivel realizar o agendamento");
     console.log(error);
